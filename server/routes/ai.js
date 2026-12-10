@@ -7,7 +7,7 @@ const Flashcard = require('../models/Flashcard');
 
 // Initialize Groq AI
 const groq = new Groq({ apiKey: process.env.GROQ_API_KEY });
-const MODEL = 'llama-3.3-70b-versatile';
+const MODEL = 'openai/gpt-oss-120b';
 
 // Default guest user ID for non-auth mode
 const GUEST_USER_ID = '000000000000000000000001';
